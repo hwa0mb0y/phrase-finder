@@ -9,3 +9,6 @@ wheels/
 # Virtual environments
 .venv
 data/raw/
+
+# 가공 결과 (재생성 가능: uv run python -m phrase_finder.extract data/raw/*.xml)
+data/processed/
